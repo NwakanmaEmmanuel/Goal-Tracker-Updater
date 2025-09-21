@@ -1,0 +1,35 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.red{
+  background-color: #ffd900;
+  color: #000000;
+}
+
+.my-inputs input{
+  padding-block: 13px;
+  padding-inline: 19px;
+  border-radius: 12px;
+  font-size: 18px;
+  margin-right: 19px;
+  color: #000000;
+  font-weight: bold;
+  }
+  .my-inputs button{
+    background-color: #ffd900;
+    border-radius: 50%;
+    padding: 20px;
+    cursor: pointer;
+  }
+
+.my-inputs + ol {
+  list-style-position: inside; /* moves number/bullet inside */
+  padding-left: 0;            /* removes extra left padding */
+  margin-left: 0;
+  font-size: 22px;
+    font-weight: 600;
+}
