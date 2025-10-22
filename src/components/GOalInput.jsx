@@ -13,7 +13,7 @@ function GoalInput( { onAddGoal, }) {
         e.preventDefault()
         if(!theGoals.trim()) return;
 
-        const myGoal = {theGoals: theGoals.trim(), id: Date.now()}
+        const myGoal = {text: theGoals.trim(), id: Date.now()}
 
         onAddGoal(myGoal)
 

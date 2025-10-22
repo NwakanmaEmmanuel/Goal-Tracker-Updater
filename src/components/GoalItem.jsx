@@ -16,7 +16,7 @@ function GoalItem( {goal,onDeleteGoal}) {
 
             <li>
         
-               <span> {goal.theGoals} </span>
+               <span> {goal.text} </span>
                <button onClick={() => onDeleteGoal(goal.id)} >❌</button>            
         
             </li> 
